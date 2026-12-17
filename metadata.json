@@ -1,0 +1,6 @@
+{
+  "name": "AI Studio Web IDE",
+  "description": "Um protótipo de IDE Web funcional com painel de inteligência (Segurança, Escalabilidade, Sugestões) e análise de código simulada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
